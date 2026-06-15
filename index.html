@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <!-- Importação da biblioteca jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <script>
+        // Variável que armazenará o texto digitado
+        var texto1;
+
+        // Executa o código quando toda a página estiver carregada
+        $(document).ready(function () {
+
+            // Adiciona um evento de clique ao botão com id="gravar"
+            $("#gravar").click(function () {
+
+                // Obtém o valor digitado no input com id="texto1"
+                // .val() = Define o valor do campo de formulário.
+                texto1 = $("#texto1").val();
+
+                // Insere o conteúdo da variável dentro da div com id="resposta"
+                // .html() = insere o conteúdo HTML do elemento selecionado
+                $("#resposta").html(texto1);
+            });
+
+        });
+    </script>
+</head>
+
+<body>
+    <input type="text" id="texto1">
+    <button id="gravar">exibir</button>
+    <div id="resposta"></div>
+</body>
+
+</html>
